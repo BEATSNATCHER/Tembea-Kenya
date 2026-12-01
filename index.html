@@ -1,97 +1,102 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tembea-Kenya</title>
-    <link rel="stylesheet" href="./CSS/style.css">  
-  </head>
-  <body>
-    <header class="navbar"> 
-      <a href="index.html">
-        <p>Tembea-Kenya</p>
-      </a>
-      <nav>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover beautiful destinations across Kenya with Tembea Kenya.">
+  <title>Tembea Kenya | Discover Kenya</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <script type="module" src="js/main.js"></script>
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.webp">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="logo" href="index.html">Tembea<span>Kenya</span></a>
+
+      <button class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="about.html">About</a>
         <a href="destinations.html">Destinations</a>
+        <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
       </nav>
-    </header>
-    <main class="container">
-      <section class="hero">
-        <h1>Tembea-Kenya</h1>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Discover the beauty of Kenya</p>
+        <h1>Your journey begins with Tembea Kenya.</h1>
         <p>
-          Best Country to visit in Africa. Explore the beauty of Kenya with us and discover the best destinations, travel tips, and cultural experiences that this amazing country has to offer.
-        </p>  
-        <button>Explore</button>
-      </section>
-      <section class="featured">
+          Explore breathtaking landscapes, discover new places
+          and create unforgettable travel experiences.
+        </p>
+        <a class="btn" href="destinations.html">Explore Destinations</a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">Explore Kenya</p>
         <h2>Featured Destinations</h2>
-        <article class="card">
-          <h3>Maasai Mara</h3>
-          <figure>
-            <img
-              src="./Images/Maasai.png"
-              alt="Beautiful wildlife of Kenya"
-              width="300"
-              height="400"
-            >
-            <figcaption>Maasai Mara.</figcaption>
-          </figure>
-          <p>Explore and discover the great migrations of Maasai Mara</p>
-          <a href="./destinations.html">Learn More</a>
-        </article>
+        <p>Find a destination that inspires your next adventure.</p>
+      </div>
 
-        <article class="card">
-          <h3>Mombasa</h3>
-          <figure>
-            <img
-              src="./Images/Mombasa.png"
-              alt="Mombasa.png"
-              height="500"
-              width="400"
-            >
-            <figcaption>Mombasa</figcaption>
-          </figure>
-          <p>The oldest city of Kenya</p>
-          <a href="./destinations.html">Learn More</a>
-        </article>
+      <div class="destination-grid" id="home-destination-grid">
+        <p>Loading destinations...</p>
+      </div>
 
-        <article class="card">
-          <h3>Nakuru</h3>
-          <figure>
-            <img
-              src="./Images/Nakuru.png"
-              alt="Nakuru"
-              height="500"
-              width="400"
-            >
-            <figcaption>Lake Nakuru</figcaption>
-          </figure>
-          <p>The home of Flamingos</p>
-          <a href="./destinations.html">Learn More</a>
-        </article>
-      </section>
-      <aside>
-        <h3>Travel Tips</h3>
-        <ul>
-          <li>
-            Best time to visit Kenya is during the dry season (June to October).
-          </li>
-          <li>Always carry sunscreen and insect repellent.</li>
-          <li>Respect local customs and traditions.</li>
-        </ul>
-      </aside>
-    </main>
-    <footer>
-      <p> &copy; 2024 Tembea-Kenya. All rights reserved.</p>
-    </footer>
-    <address>
-      <p>
-        Contact us at:
-        <a href="mailto:elyasjimale221@gmail.com">elyasjimale221@gmail.com</a>
-      </p>
-    </address>
-  </body>
+      <div class="center">
+        <a href="destinations.html" class="btn">View All Destinations</a>
+      </div>
+    </section>
+
+    <section class="tips-section">
+      <div class="container">
+        <h2>Travel Tips</h2>
+        <div class="tips-grid">
+          <article>
+            <h3>Plan Ahead</h3>
+            <p>Research your destination and organise your journey early.</p>
+          </article>
+          <article>
+            <h3>Respect Local Culture</h3>
+            <p>Learn about local traditions and respect the communities you visit.</p>
+          </article>
+          <article>
+            <h3>Travel Responsibly</h3>
+            <p>Protect nature and keep the places you visit clean.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Tembea Kenya. All rights reserved.</p>
+      <address>
+        Email: <a href="mailto:elyasjimale221@gmail.com">elyasjimale221@gmail.com</a>
+      </address>
+    </div>
+  </footer>
+
+</body>
 </html>
