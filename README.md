@@ -69,26 +69,6 @@ Static HTML card structure is created first. Destination information is then add
 
 Using `textContent` instead of inserting destination information through `innerHTML` helps prevent untrusted text from being interpreted as HTML. It makes the rendering process safer.
 
-## Form Validation
-
-The contact form checks:
-
-- Full name is provided.
-- Email is provided and contains `@`.
-- Message is provided and contains at least 20 characters.
-
-Invalid fields display accessible error messages. A successful validation displays a confirmation message.
-
-The current form is a frontend demonstration. It does not transmit or permanently store inquiries.
-
-## Deployment
-
-The website can be deployed using GitHub Pages or Netlify.
-
-After deployment, add your live website URL here:
-
-**Live Website:** Add your deployed URL.
-
 ## Future Improvements
 
 - Connect a real travel or accommodation API.
