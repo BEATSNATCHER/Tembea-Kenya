@@ -9,7 +9,7 @@ export const destinations = [
     nights: 5,
     isAvailable: true,
     description: "Relax on beautiful white sands beside the Indian Ocean.",
-    image: "images/diani.jpg",
+    image: "./images/diani.jpg",
     imageAlt: "White sandy beach and palm trees at Diani"
   },
   {
@@ -21,7 +21,7 @@ export const destinations = [
     nights: 3,
     isAvailable: true,
     description: "Explore coastal culture, historic streets and ocean views.",
-    image: "images/mombasa.jpg",
+    image: "./images/mombasa.jpg",
     imageAlt: "Historic coastal architecture in Mombasa"
   },
   {
@@ -33,7 +33,7 @@ export const destinations = [
     nights: 4,
     isAvailable: false,
     description: "Discover Swahili heritage and the peaceful island atmosphere.",
-    image: "images/lamu.jpg",
+    image: "./images/lamu.jpg",
     imageAlt: "Traditional architecture on Lamu Island"
   },
   {
@@ -45,7 +45,7 @@ export const destinations = [
     nights: 3,
     isAvailable: true,
     description: "Experience Kenya's famous savannah and wildlife.",
-    image: "images/maasai-mara.jpg",
+    image: "./images/maasai-mara.jpg",
     imageAlt: "Wildlife and open savannah in Maasai Mara"
   },
   {
@@ -69,7 +69,7 @@ export const destinations = [
     nights: 2,
     isAvailable: true,
     description: "Explore a beautiful lake surrounded by rich wildlife.",
-    image: "images/lake-nakuru.jpg",
+    image: "./images/lake-nakuru.jpg",
     imageAlt: "Lake Nakuru landscape"
   },
   {
@@ -81,7 +81,7 @@ export const destinations = [
     nights: 4,
     isAvailable: true,
     description: "Discover mountain scenery, forests and hiking experiences.",
-    image: "images/mount-kenya.jpg",
+    image: "./images/mount-kenya.jpg",
     imageAlt: "Mount Kenya rising above the surrounding landscape"
   },
   {
@@ -93,7 +93,7 @@ export const destinations = [
     nights: 2,
     isAvailable: true,
     description: "Explore dramatic cliffs, gorges and outdoor adventures.",
-    image: "images/hells-gate.jpg",
+    image: "./images/hells-gate.jpg",
     imageAlt: "Rock formations in Hell's Gate National Park"
   }
 ];
